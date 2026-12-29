@@ -1,0 +1,30 @@
+[
+  {
+    "filename": "rizqhub-homepage-hero-landscape.png",
+    "aspect_ratio": "landscape",
+    "usage": "Homepage hero banner above fold",
+    "alt_text": "Warm-lit artisan workspace with hands carefully arranging handwoven textiles in jewel tones. Soft natural light spills across cream and terracotta surfaces. Indian craft goods visible in soft focus.",
+    "prompt": "Premium photorealistic composition: close-up of weathered hands arranging handwoven silk textiles on a warm cream table. Soft golden hour light from left, casting warm shadows. In background, blurred bottles of traditional indigo dye, copper jewelry, and embroidered fabrics. Color palette: midnight indigo, warm gold, terracotta, cream. Depth of field emphasizes human craftsmanship and care. No text, no logos, no artificial elements. Shot style: editorial, clean, dignified, cinematic."
+  },
+  {
+    "filename": "rizqhub-seller-workshop-portrait.png",
+    "aspect_ratio": "portrait",
+    "usage": "Seller onboarding page, trust pillar card, seller workshop section",
+    "alt_text": "Indian textile artisan at work in a sun-lit traditional workshop. Partially finished woven fabric on loom, shelves of colored thread spools behind, warm natural light highlighting the craft.",
+    "prompt": "Premium photorealistic vertical composition: Indian textile artisan (unidentifiable, partial shoulder/hands visible) working at a traditional wooden loom in natural daylight studio. Warp threads in emerald and indigo tones. Soft, directional sunlight from high window creates warm gold highlights on the fabric and neutral surfaces. Blurred background shows spools of thread in cream and warm tones. No faces in focus. No text. Color palette dominated by midnight indigo, warm gold, emerald, cream. Shot conveys skilled labor, tradition, and care. Editorial magazine quality."
+  },
+  {
+    "filename": "rizqhub-trust-transparency-square.png",
+    "aspect_ratio": "square",
+    "usage": "Landed-cost concept card, trust signals section, trust/transparency messaging",
+    "alt_text": "Minimalist flat-lay of transparent glass box containing layered Indian goods with layered semi-transparent price/cost cards beside it. Warm gold and cream tones with midnight indigo accents. Clean, clear arrangement suggesting transparency.",
+    "prompt": "Premium photorealistic flat-lay square composition: transparent glass or acrylic box positioned center, containing folded handwoven textile (indigo/gold), small ceramic vessel (terracotta), and jewelry piece (gold-toned). Beside the box, layered semi-transparent cards in cream and gold tones suggesting price breakdown (no readable numbers/text). Soft directional lighting creates clear shadows. Background is warm cream with touches of midnight indigo. Overall mood: clarity, layered transparency, organized honesty. No brand logos, no text. Minimalist, editorial, premium product photography style."
+  },
+  {
+    "filename": "rizqhub-products-provenance-landscape.png",
+    "aspect_ratio": "landscape",
+    "usage": "Story-rich discovery section, product collage banner, regional/category showcase",
+    "alt_text": "Curated flat-lay arrangement of diverse Indian craft goods: embroidered textile, ceramic vessel, brass jewelry, woven basket, wooden spoon. Warm cream background with shadows suggesting depth and story. Shot style: editorial, story-focused.",
+    "prompt": "Premium photorealistic horizontal flat-lay composition of diverse Indian artisan goods arranged with intention on warm cream linen: a partially folded embroidered textile in deep indigo and gold, a hand-thrown terracotta ceramic vessel, several pieces of warm-toned brass or gold jewelry, a finely woven natural fiber basket, a wooden spoon with traditional carving. Soft directional golden-hour light creates depth and shadows. Mint green plant leaf accent for color. No readable text, no logos, no price tags. Color palette: midnight indigo, warm gold, terracotta, cream, emerald. Mood: curated, story-rich, handmade authenticity. Editorial product photography, luxury lifestyle magazine style."
+  }
+]
